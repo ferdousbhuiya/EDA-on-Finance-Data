@@ -1,0 +1,49 @@
+# This is a comment
+
+# --- General Ignore Rules ---
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary files created by editors or OS
+*~
+*.swp
+.DS_Store
+.vscode/
+
+# Build and distribution
+dist/
+build/
+*.egg-info/
+.coverage
+.tox/
+
+# Virtual environment
+.venv/
+venv/
+env/
+/venv
+/env
+
+# IDE-specific files
+.idea/
+.vscode/
+.sublime-project
+.sublime-workspace
+
+# Sensitive information
+.env
+.flaskenv
+*.key
+*.pem
+*.p12
+
+# Database files
+*.db
+db.sqlite3
+
+# Log and data files
+*.log
+data/
+media/
